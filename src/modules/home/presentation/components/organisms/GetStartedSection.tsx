@@ -4,11 +4,11 @@ import { BookOpen, ExternalLink, Terminal } from "lucide-react";
 import { CodePanel } from "@/modules/shared/presentation/components/ui/CodePanel";
 
 import {
-  INSTALL_ITEMS,
   RELEASES_URL,
   REPOSITORY_URL,
   RUN_ITEMS,
 } from "../../../application/constants/site-content";
+import { InstallGuide } from "./InstallGuide";
 
 const STEPS = [
   {
@@ -88,7 +88,7 @@ export function GetStartedSection() {
         <div className="min-w-0 space-y-4">
           <div className="min-w-0">
             <StepLabel number="01" title="Install" icon={<Terminal aria-hidden="true" className="size-3.5" />} />
-            <CodePanel items={[...INSTALL_ITEMS]} />
+            <InstallGuide />
           </div>
 
           <div className="min-w-0">
