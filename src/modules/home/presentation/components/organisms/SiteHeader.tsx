@@ -15,7 +15,7 @@ export function SiteHeader({
 }) {
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-canvas/80 backdrop-blur-xl">
-      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-3 px-5">
+      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-2 px-4 sm:gap-3 sm:px-5">
         <a href="#top" aria-label="Codewise home" className="inline-flex items-center">
           <BrandLogo markClassName="size-[29px] sm:size-[32px]" wordClassName="h-[18px] sm:h-[21px]" />
         </a>

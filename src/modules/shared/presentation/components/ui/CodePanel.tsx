@@ -49,7 +49,7 @@ export function CodePanel({
   return (
     <div
       className={cn(
-        "overflow-hidden rounded-xl border border-line bg-canvas-2 shadow-[var(--cw-shadow)]",
+        "min-w-0 max-w-full overflow-hidden rounded-xl border border-line bg-canvas-2 shadow-[var(--cw-shadow)]",
         className,
       )}
     >
@@ -94,7 +94,7 @@ export function CodePanel({
           )}
         </button>
       </div>
-      <pre className="overflow-x-auto p-4 font-mono text-[12px] leading-relaxed text-ink/90">
+      <pre className="w-full max-w-full overflow-x-auto whitespace-pre-wrap break-all p-4 font-mono text-[12px] leading-relaxed text-ink/90 sm:whitespace-pre sm:break-normal">
         <code>{activeItem?.code}</code>
       </pre>
     </div>

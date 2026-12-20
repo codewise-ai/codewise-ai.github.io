@@ -35,14 +35,14 @@ export function FeaturesSection() {
           </p>
         </div>
 
-        <div className="mt-10 grid gap-4 md:grid-cols-3">
+        <div className="mt-10 grid grid-cols-1 gap-4 md:grid-cols-3">
           {FEATURES.map((feature) => {
             const Icon = ICONS[feature.icon];
             const accent = ACCENTS[feature.accent];
             return (
               <article
                 key={feature.index}
-                className="flex flex-col rounded-2xl border border-line bg-panel/80 p-5 transition hover:border-line hover:bg-panel"
+                className="flex min-w-0 flex-col rounded-2xl border border-line bg-panel/80 p-5 transition hover:border-line hover:bg-panel"
               >
                 <div className="flex items-center justify-between">
                   <span

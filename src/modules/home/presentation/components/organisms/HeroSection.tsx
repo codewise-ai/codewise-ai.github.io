@@ -11,8 +11,8 @@ export function HeroSection() {
         className="pointer-events-none absolute -right-32 top-0 -z-10 size-[460px] rounded-full bg-violet/10 blur-3xl"
       />
 
-      <div className="mx-auto grid max-w-6xl items-center gap-12 px-5 lg:grid-cols-[1.05fr_0.95fr] lg:gap-10">
-        <div>
+      <div className="mx-auto grid max-w-6xl grid-cols-1 items-center gap-12 px-5 lg:grid-cols-[1.05fr_0.95fr] lg:gap-10">
+        <div className="min-w-0">
           <div className="inline-flex items-center gap-2 rounded-full border border-line bg-panel/70 px-3 py-1 text-[10px] font-medium uppercase tracking-[0.16em] text-brand">
             <Sparkles aria-hidden="true" className="size-3" />
             Architecture-aware coding workspace
@@ -59,7 +59,7 @@ export function HeroSection() {
           </ul>
         </div>
 
-        <div className="relative">
+        <div className="relative min-w-0">
           <div
             aria-hidden="true"
             className="absolute -inset-5 -z-10 rounded-[32px] bg-brand/10 blur-2xl"
@@ -88,7 +88,7 @@ export function HeroSection() {
                 </span>
               </div>
 
-              <div className="grid gap-2.5 sm:grid-cols-2">
+              <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
                 <ModelCard
                   label="Layers"
                   tone="brand"

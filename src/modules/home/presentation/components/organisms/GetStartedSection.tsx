@@ -34,8 +34,8 @@ const STEPS = [
 export function GetStartedSection() {
   return (
     <section id="get-started" className="scroll-mt-24 border-t border-line-2 py-20">
-      <div className="mx-auto grid max-w-6xl gap-10 px-5 lg:grid-cols-[0.9fr_1.1fr]">
-        <div>
+      <div className="mx-auto grid max-w-6xl grid-cols-1 gap-10 px-5 lg:grid-cols-[0.9fr_1.1fr]">
+        <div className="min-w-0">
           <p className="text-[10px] font-semibold uppercase tracking-[0.18em] text-brand">
             Get started
           </p>
@@ -85,20 +85,20 @@ export function GetStartedSection() {
           </div>
         </div>
 
-        <div className="space-y-4">
-          <div>
+        <div className="min-w-0 space-y-4">
+          <div className="min-w-0">
             <StepLabel number="01" title="Install" icon={<Terminal aria-hidden="true" className="size-3.5" />} />
             <CodePanel items={[...INSTALL_ITEMS]} />
           </div>
 
-          <div>
+          <div className="min-w-0">
             <StepLabel number="02" title="Run" />
             <CodePanel items={[...RUN_ITEMS]} />
           </div>
 
-          <div>
+          <div className="min-w-0">
             <StepLabel number="03" title="Connect" />
-            <div className="grid gap-3 sm:grid-cols-2">
+            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
               <div className="rounded-xl border border-line bg-panel/80 p-4">
                 <p className="text-[9px] font-semibold uppercase tracking-[0.14em] text-dim">
                   MCP endpoint
