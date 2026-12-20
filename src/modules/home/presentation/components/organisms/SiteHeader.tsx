@@ -65,7 +65,7 @@ export function SiteHeader({
           <a
             href="#get-started"
             className={cn(
-              "btn btn-primary btn-sm h-8 rounded-lg px-3.5 text-[11px] font-semibold shadow-none",
+              "btn btn-primary btn-sm h-8 rounded-lg px-3.5 text-[11px] font-semibold text-brand-ink shadow-none",
             )}
           >
             Get started

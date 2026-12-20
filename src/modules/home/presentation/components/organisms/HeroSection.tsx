@@ -33,7 +33,7 @@ export function HeroSection() {
           <div className="mt-7 flex flex-wrap items-center gap-3">
             <a
               href="#get-started"
-              className="btn btn-primary h-10 rounded-lg px-4 text-[12px] font-semibold shadow-none"
+              className="btn btn-primary h-10 rounded-lg px-4 text-[12px] font-semibold text-brand-ink shadow-none"
             >
               Get started
               <ArrowRight aria-hidden="true" className="size-3.5" />
