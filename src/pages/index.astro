@@ -1,0 +1,41 @@
+---
+import "@/wiring/style.css";
+
+import { HomePage } from "@/modules/home/presentation/components/pages/HomePage";
+---
+
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Codewise keeps your source code aligned with an explicit software architecture and system design, and gives coding agents the model, guardrails and docs they need over MCP."
+    />
+    <meta name="theme-color" content="#0b0e15" />
+    <meta property="og:title" content="Codewise — Keep code aligned with architecture" />
+    <meta
+      property="og:description"
+      content="Architecture-aware coding workspace with MCP tools and guide resources for coding agents."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://codewise-ai.github.io/" />
+    <meta property="og:image" content="https://codewise-ai.github.io/codewise-logo.svg" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Codewise — Keep code aligned with architecture</title>
+    <script is:inline>
+      (function () {
+        try {
+          var stored = localStorage.getItem("cw-theme");
+          if (stored === "light" || stored === "dark") {
+            document.documentElement.setAttribute("data-theme", stored);
+          }
+        } catch (error) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <HomePage client:load />
+  </body>
+</html>
