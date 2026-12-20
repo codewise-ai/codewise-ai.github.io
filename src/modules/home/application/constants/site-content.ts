@@ -36,12 +36,6 @@ export const FEATURES = [
   },
 ] as const;
 
-export const HERO_CHECKS = [
-  "Local-first workspace",
-  "GraphQL model introspection",
-  "MCP tools and docs resources",
-] as const;
-
 export const INSTALL_ITEMS = [
   {
     label: "Windows (PowerShell)",

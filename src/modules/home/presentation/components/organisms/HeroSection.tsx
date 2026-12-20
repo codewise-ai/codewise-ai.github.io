@@ -1,6 +1,6 @@
-import { ArrowRight, Check, Github, Sparkles } from "lucide-react";
+import { ArrowRight, Github } from "lucide-react";
 
-import { HERO_CHECKS, REPOSITORY_URL } from "../../../application/constants/site-content";
+import { REPOSITORY_URL } from "../../../application/constants/site-content";
 
 export function HeroSection() {
   return (
@@ -13,24 +13,18 @@ export function HeroSection() {
 
       <div className="mx-auto grid max-w-6xl grid-cols-1 items-center gap-12 px-5 lg:grid-cols-[1.05fr_0.95fr] lg:gap-10">
         <div className="min-w-0">
-          <div className="inline-flex items-center gap-2 rounded-full border border-line bg-panel/70 px-3 py-1 text-[10px] font-medium uppercase tracking-[0.16em] text-brand">
-            <Sparkles aria-hidden="true" className="size-3" />
-            Architecture-aware coding workspace
-          </div>
-
-          <h1 className="mt-5 text-4xl font-semibold leading-[1.06] tracking-[-0.03em] text-ink sm:text-5xl lg:text-[56px]">
+          <h1 className="text-4xl font-semibold leading-[1.06] tracking-[-0.03em] text-ink sm:text-5xl lg:text-[56px]">
             Keep your code
             <br />
             <span className="text-brand">aligned with architecture.</span>
           </h1>
 
-          <p className="mt-5 max-w-xl text-[15px] leading-relaxed text-muted">
-            Codewise defines the software architecture and system design as a live model, then
-            gives coding agents the contracts, guardrails and documentation they need over MCP
-            — so every source file stays on the map.
+          <p className="mt-4 max-w-xl text-[15px] leading-relaxed text-muted">
+            Define your architecture as a living model, then give coding agents the contracts
+            and guardrails to build to it over MCP.
           </p>
 
-          <div className="mt-7 flex flex-wrap items-center gap-3">
+          <div className="mt-6 flex flex-wrap items-center gap-3">
             <a
               href="#get-started"
               className="btn btn-primary h-10 rounded-lg px-4 text-[12px] font-semibold text-brand-ink shadow-none"
@@ -48,15 +42,6 @@ export function HeroSection() {
               View on GitHub
             </a>
           </div>
-
-          <ul className="mt-7 flex flex-wrap gap-x-5 gap-y-2 text-[11px] text-muted">
-            {HERO_CHECKS.map((check) => (
-              <li key={check} className="inline-flex items-center gap-1.5">
-                <Check aria-hidden="true" className="size-3 text-brand" />
-                {check}
-              </li>
-            ))}
-          </ul>
         </div>
 
         <div className="relative min-w-0">
