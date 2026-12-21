@@ -1,0 +1,41 @@
+---
+import "@/wiring/style.css";
+
+import { HowItWorksPage } from "@/modules/how-it-works/presentation/components/pages/HowItWorksPage";
+---
+
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="One model, three stages, every file checked: how Codewise guides coding agents with architecture contracts and catches drift before review."
+    />
+    <meta name="theme-color" content="#0b0e15" />
+    <meta property="og:title" content="How it works — Codewise" />
+    <meta
+      property="og:description"
+      content="Architecture design, system design and development over MCP — validated, hashed and tracked for drift."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://codewise-ai.github.io/how-it-works/" />
+    <meta property="og:image" content="https://codewise-ai.github.io/codewise-logo.svg" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>How it works — Codewise</title>
+    <script is:inline>
+      (function () {
+        try {
+          var stored = localStorage.getItem("cw-theme");
+          if (stored === "light" || stored === "dark") {
+            document.documentElement.setAttribute("data-theme", stored);
+          }
+        } catch (error) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <HowItWorksPage client:load />
+  </body>
+</html>

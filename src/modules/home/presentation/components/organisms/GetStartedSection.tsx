@@ -2,12 +2,9 @@ import type { ReactNode } from "react";
 import { BookOpen, ExternalLink, Terminal } from "lucide-react";
 
 import { CodePanel } from "@/modules/shared/presentation/components/ui/CodePanel";
+import { RELEASES_URL, REPOSITORY_URL } from "@/modules/shared/application/constants/site-links";
 
-import {
-  RELEASES_URL,
-  REPOSITORY_URL,
-  RUN_ITEMS,
-} from "../../../application/constants/site-content";
+import { RUN_ITEMS } from "../../../application/constants/site-content";
 import { InstallGuide } from "./InstallGuide";
 
 const STEPS = [

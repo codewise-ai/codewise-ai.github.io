@@ -16,13 +16,19 @@ npm run preview
 
 ```text
 src/
-├─ pages/index.astro              # Astro entry, imports global styles and mounts HomePage
-├─ wiring/style.css               # Tailwind + daisyUI + Codewise tokens (dark and light)
+├─ pages/
+│  ├─ index.astro                  # Home entry, imports global styles and mounts HomePage
+│  └─ how-it-works.astro           # How it works entry, mounts HowItWorksPage
+├─ wiring/style.css                # Tailwind + daisyUI + Codewise tokens (dark and light)
 ├─ modules/
-│  ├─ shared/presentation/        # BrandLogo (from Codewise.Ui), cn(), CodePanel, useTheme
-│  └─ home/
-│     ├─ application/constants/   # site copy, install commands, links
-│     └─ presentation/components/ # header, hero, features, get-started, footer, page
+│  ├─ shared/
+│  │  ├─ application/constants/    # GitHub and releases links
+│  │  └─ presentation/             # SiteHeader, SiteFooter, BrandLogo, CodePanel, Eyebrow, Mono, WindowDots, cn(), useTheme
+│  ├─ home/
+│  │  ├─ application/constants/    # install commands
+│  │  └─ presentation/components/  # hero, trust strip, challenge, answer, outcomes, compare teaser, fits, get started, page
+│  └─ how-it-works/
+│     └─ presentation/components/  # intro, stages, agent integration, guardrails, example, compare, FAQ, final CTA, page
 public/
 ├─ favicon.svg
 └─ codewise-logo.svg
